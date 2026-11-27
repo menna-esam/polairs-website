@@ -40,6 +40,14 @@ label{display:block;font-size:14px;color:var(--mu);margin:8px 0 3px}.r{display:f
 <body>
 <div class="app"><aside id="nv"></aside><main id="app"></main></div><div id="ts"></div>
 <script>
+const SUPABASE_URL = "https://afthfafskcverlasaocw.supabase.co";
+const SUPABASE_KEY = "sb_publishable_jGARYZGNORL2SRDcVzHtHg_1p6pd8aH";
+
+const SB = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
 const K="polaris_clean_v1",TD=()=>new Date().toISOString().slice(0,10),$=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ago=k=>new Date(Date.now()-k*864e5).toISOString().slice(0,10),uid=()=>Date.now()+Math.random();
